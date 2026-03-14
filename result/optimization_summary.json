@@ -1,0 +1,59 @@
+{
+  "时间最优解": {
+    "parameters": {
+      "b": 8.992672358025986,
+      "c": 3.0,
+      "deg": -19.481919549516945
+    },
+    "objectives": {
+      "time_loss": 0.9249999999999999,
+      "energy_loss": 4.176640962315342
+    },
+    "performance": {
+      "time_to_reach": 0.385,
+      "total_work": 1.5233975788316116,
+      "max_velocity": 1.770295472325952,
+      "max_force": 6.462178857840005,
+      "time_efficiency": 0.5194805194805195,
+      "energy_efficiency": 0.1931866008515761
+    }
+  },
+  "能效最优解": {
+    "parameters": {
+      "b": 0.13025706304336213,
+      "c": 0.9666687649295661,
+      "deg": 19.92123628728422
+    },
+    "objectives": {
+      "time_loss": 2.925,
+      "energy_loss": 0.0
+    },
+    "performance": {
+      "time_to_reach": 0.785,
+      "total_work": 0.2924346506466504,
+      "max_velocity": 0.775057098897106,
+      "max_force": 1.0689205594186055,
+      "time_efficiency": 0.25477707006369427,
+      "energy_efficiency": 1.0063786878511995
+    }
+  },
+  "平衡最优解": {
+    "parameters": {
+      "b": 0.13025706304336213,
+      "c": 0.9666687649295661,
+      "deg": 19.92123628728422
+    },
+    "objectives": {
+      "time_loss": 2.925,
+      "energy_loss": 0.0
+    },
+    "performance": {
+      "time_to_reach": 0.785,
+      "total_work": 0.2924346506466504,
+      "max_velocity": 0.775057098897106,
+      "max_force": 1.0689205594186055,
+      "time_efficiency": 0.25477707006369427,
+      "energy_efficiency": 1.0063786878511995
+    }
+  }
+}
